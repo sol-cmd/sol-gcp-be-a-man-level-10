@@ -97,3 +97,4 @@ The GitHub repo `tiqsclass6/gcp-be-a-man-level-10` contains two main branches:
 
 ---
 # sol-gcp-be-a-man-level-10
+# sol-gcp-bam-10
